@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.sakib.blackbox.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\sakib\\Downloads\\BlackBox\\BlackBox\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1,2",
+                        "startColumns": "4,4",
+                        "startOffsets": "16,62",
+                        "endColumns": "45,126",
+                        "endOffsets": "57,184"
+                    },
+                    "to": {
+                        "startLines": "3,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "99,145",
+                        "endColumns": "45,126",
+                        "endOffsets": "140,267"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\sakib\\Downloads\\BlackBox\\BlackBox\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "43",
+                        "endOffsets": "55"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "43",
+                        "endOffsets": "94"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\sakib\\Downloads\\BlackBox\\BlackBox\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1,11,16,21",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "16,587,802,1034",
+                        "endLines": "9,14,19,25",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "581,796,1028,1352"
+                    },
+                    "to": {
+                        "startLines": "5,14,18,22",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "272,842,1056,1287",
+                        "endLines": "13,17,21,26",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "837,1051,1282,1605"
+                    }
+                }
+            ]
+        }
+    ]
+}

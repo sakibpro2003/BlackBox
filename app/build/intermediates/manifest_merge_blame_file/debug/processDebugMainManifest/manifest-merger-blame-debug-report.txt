@@ -1,0 +1,230 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sakib.blackbox"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="30"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+11-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:4:5-82
+11-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:4:22-79
+12    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+12-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:5:5-72
+12-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:5:22-69
+13    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+13-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:6:5-95
+13-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:6:22-92
+14
+15    <queries>
+15-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:8:5-13:15
+16        <intent>
+16-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:9:9-12:18
+17            <action android:name="android.intent.action.MAIN" />
+17-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:10:13-65
+17-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:10:21-62
+18
+19            <category android:name="android.intent.category.LAUNCHER" />
+19-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:11:13-73
+19-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:11:23-70
+20        </intent>
+21    </queries>
+22
+23    <application
+23-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:15:5-106:19
+24        android:allowBackup="false"
+24-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:16:9-36
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:icon="@mipmap/ic_launcher"
+27-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:17:9-43
+28        android:label="@string/app_name"
+28-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:18:9-41
+29        android:testOnly="true"
+30        android:theme="@style/AppTheme" >
+30-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:19:9-40
+31        <activity
+31-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:21:9-24:109
+32            android:name="com.sakib.blackbox.MainActivity"
+32-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:22:13-41
+33            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize"
+33-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:24:13-106
+34            android:exported="true" />
+34-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:23:13-36
+35
+36        <activity-alias
+36-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:40:9-51:26
+37            android:name="com.sakib.blackbox.CalcAlias"
+37-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:41:13-38
+38            android:enabled="false"
+38-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:42:13-36
+39            android:exported="true"
+39-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:43:13-36
+40            android:icon="@mipmap/ic_calc"
+40-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:44:13-43
+41            android:label="Calculator"
+41-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:45:13-39
+42            android:targetActivity="com.sakib.blackbox.MainActivity" >
+42-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:46:13-51
+43            <intent-filter>
+43-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:34:13-37:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:10:13-65
+44-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:10:21-62
+45
+46                <category android:name="android.intent.category.LAUNCHER" />
+46-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:11:13-73
+46-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:11:23-70
+47            </intent-filter>
+48        </activity-alias> <!-- Launcher entries: normal BlackBox icon, or the optional Calculator disguise -->
+49        <activity-alias
+49-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:27:9-38:26
+50            android:name="com.sakib.blackbox.LauncherAlias"
+50-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:28:13-42
+51            android:enabled="true"
+51-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:29:13-35
+52            android:exported="true"
+52-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:30:13-36
+53            android:icon="@mipmap/ic_launcher"
+53-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:31:13-47
+54            android:label="@string/app_name"
+54-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:32:13-45
+55            android:targetActivity="com.sakib.blackbox.MainActivity" >
+55-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:33:13-51
+56            <intent-filter>
+56-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:34:13-37:29
+57                <action android:name="android.intent.action.MAIN" />
+57-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:10:13-65
+57-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:10:21-62
+58
+59                <category android:name="android.intent.category.LAUNCHER" />
+59-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:11:13-73
+59-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:11:23-70
+60            </intent-filter>
+61        </activity-alias>
+62
+63        <!-- Invisible share target: hides files instantly without opening the app -->
+64        <activity
+64-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:54:9-72:20
+65            android:name="com.sakib.blackbox.ShareReceiverActivity"
+65-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:55:13-50
+66            android:excludeFromRecents="true"
+66-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:57:13-46
+67            android:exported="true"
+67-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:56:13-36
+68            android:label="@string/app_name"
+68-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:58:13-45
+69            android:noHistory="true"
+69-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:59:13-37
+70            android:taskAffinity=""
+70-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:60:13-36
+71            android:theme="@style/Invisible" >
+71-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:61:13-45
+72            <intent-filter>
+72-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:62:13-66:29
+73                <action android:name="android.intent.action.SEND" />
+73-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:63:17-69
+73-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:63:25-66
+74
+75                <category android:name="android.intent.category.DEFAULT" />
+75-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:64:17-76
+75-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:64:27-73
+76
+77                <data android:mimeType="*/*" />
+77-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:65:17-48
+77-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:65:23-45
+78            </intent-filter>
+79            <intent-filter>
+79-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:67:13-71:29
+80                <action android:name="android.intent.action.SEND_MULTIPLE" />
+80-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:68:17-78
+80-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:68:25-75
+81
+82                <category android:name="android.intent.category.DEFAULT" />
+82-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:64:17-76
+82-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:64:27-73
+83
+84                <data android:mimeType="*/*" />
+84-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:65:17-48
+84-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:65:23-45
+85            </intent-filter>
+86        </activity>
+87        <activity
+87-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:74:9-77:40
+88            android:name="com.sakib.blackbox.ViewerActivity"
+88-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:75:13-43
+89            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize"
+89-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:76:13-106
+90            android:exported="false" />
+90-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:77:13-37
+91        <activity
+91-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:78:9-79
+92            android:name="com.sakib.blackbox.SettingsActivity"
+92-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:78:19-51
+93            android:exported="false" />
+93-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:78:52-76
+94        <activity
+94-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:79:9-78
+95            android:name="com.sakib.blackbox.AppLockActivity"
+95-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:79:19-50
+96            android:exported="false" />
+96-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:79:51-75
+97        <activity
+97-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:80:9-76
+98            android:name="com.sakib.blackbox.AboutActivity"
+98-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:80:19-48
+99            android:exported="false" />
+99-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:80:49-73
+100        <activity
+100-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:81:9-86:39
+101            android:name="com.sakib.blackbox.LockActivity"
+101-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:82:13-41
+102            android:excludeFromRecents="true"
+102-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:83:13-46
+103            android:exported="false"
+103-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:84:13-37
+104            android:launchMode="singleTask"
+104-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:85:13-44
+105            android:taskAffinity="" />
+105-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:86:13-36
+106
+107        <provider
+107-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:88:9-92:50
+108            android:name="com.sakib.blackbox.VaultProvider"
+108-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:89:13-42
+109            android:authorities="com.sakib.blackbox.provider"
+109-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:90:13-62
+110            android:exported="false"
+110-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:91:13-37
+111            android:grantUriPermissions="true" />
+111-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:92:13-47
+112
+113        <service
+113-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:94:9-105:19
+114            android:name="com.sakib.blackbox.AppLockService"
+114-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:95:13-43
+115            android:exported="true"
+115-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:96:13-36
+116            android:label="@string/app_name"
+116-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:97:13-45
+117            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+117-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:98:13-79
+118            <intent-filter>
+118-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:99:13-101:29
+119                <action android:name="android.accessibilityservice.AccessibilityService" />
+119-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:100:17-92
+119-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:100:25-89
+120            </intent-filter>
+121
+122            <meta-data
+122-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:102:13-104:64
+123                android:name="android.accessibilityservice"
+123-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:103:17-60
+124                android:resource="@xml/accessibility_config" />
+124-->C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:104:17-61
+125        </service>
+126    </application>
+127
+128</manifest>

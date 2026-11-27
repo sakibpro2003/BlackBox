@@ -1,0 +1,109 @@
+Marking drawable:ic_check:2130837507 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking style:PinTheme:2131034115 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_lock:2130837519 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_backspace:2130837505 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_play:2130837524 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_chevron:2130837508 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_search:2130837526 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_view:2130837533 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_more:2130837521 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_close:2130837509 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_launcher_fg:2130837518 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_select_all:2130837527 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_history:2130837514 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_delete_forever:2130837510 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_restore:2130837525 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_move:2130837522 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_trash:2130837531 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_share:2130837528 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_edit:2130837511 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_key:2130837517 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_shield:2130837529 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_info:2130837516 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_folder:2130837513 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_mail:2130837520 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_file:2130837512 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+@color/calc_bg : reachable=false
+@drawable/dlg_bg : reachable=false
+@drawable/ic_backspace : reachable=true
+@drawable/ic_calc_fg : reachable=false
+@drawable/ic_check : reachable=true
+@drawable/ic_chevron : reachable=true
+@drawable/ic_close : reachable=true
+@drawable/ic_delete_forever : reachable=true
+@drawable/ic_edit : reachable=true
+@drawable/ic_file : reachable=true
+@drawable/ic_folder : reachable=true
+@drawable/ic_history : reachable=true
+@drawable/ic_image : reachable=false
+@drawable/ic_info : reachable=true
+@drawable/ic_key : reachable=true
+@drawable/ic_launcher_fg : reachable=true
+@drawable/ic_lock : reachable=true
+@drawable/ic_mail : reachable=true
+@drawable/ic_more : reachable=true
+@drawable/ic_move : reachable=true
+@drawable/ic_new_folder : reachable=false
+@drawable/ic_play : reachable=true
+@drawable/ic_restore : reachable=true
+@drawable/ic_search : reachable=true
+@drawable/ic_select_all : reachable=true
+@drawable/ic_share : reachable=true
+@drawable/ic_shield : reachable=true
+@drawable/ic_sort : reachable=false
+@drawable/ic_trash : reachable=true
+@drawable/ic_tune : reachable=false
+@drawable/ic_view : reachable=true
+@mipmap/ic_calc : reachable=true
+    @color/calc_bg
+    @drawable/ic_calc_fg
+@mipmap/ic_launcher : reachable=true
+    @drawable/ic_launcher_fg
+@string/app_name : reachable=true
+@string/svc_desc : reachable=false
+@style/AppTheme : reachable=true
+    @style/Dlg
+@style/Dlg : reachable=false
+    @drawable/dlg_bg
+@style/Invisible : reachable=true
+@style/PinTheme : reachable=true
+@xml/accessibility_config : reachable=true
+    @string/svc_desc
+
+The root reachable resources are:
+ drawable:ic_backspace:2130837505
+ drawable:ic_check:2130837507
+ drawable:ic_chevron:2130837508
+ drawable:ic_close:2130837509
+ drawable:ic_delete_forever:2130837510
+ drawable:ic_edit:2130837511
+ drawable:ic_file:2130837512
+ drawable:ic_folder:2130837513
+ drawable:ic_history:2130837514
+ drawable:ic_info:2130837516
+ drawable:ic_key:2130837517
+ drawable:ic_launcher_fg:2130837518
+ drawable:ic_lock:2130837519
+ drawable:ic_mail:2130837520
+ drawable:ic_more:2130837521
+ drawable:ic_move:2130837522
+ drawable:ic_play:2130837524
+ drawable:ic_restore:2130837525
+ drawable:ic_search:2130837526
+ drawable:ic_select_all:2130837527
+ drawable:ic_share:2130837528
+ drawable:ic_shield:2130837529
+ drawable:ic_trash:2130837531
+ drawable:ic_view:2130837533
+ mipmap:ic_calc:2130903040
+ mipmap:ic_launcher:2130903041
+ string:app_name:2130968576
+ style:AppTheme:2131034112
+ style:Invisible:2131034114
+ style:PinTheme:2131034115
+ xml:accessibility_config:2131099648
+Unused resources are: 
+ drawable:ic_image:2130837515
+ drawable:ic_new_folder:2130837523
+ drawable:ic_sort:2130837530
+ drawable:ic_tune:2130837532

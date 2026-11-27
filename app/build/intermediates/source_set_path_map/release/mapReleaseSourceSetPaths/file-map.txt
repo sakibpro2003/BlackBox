@@ -1,0 +1,8 @@
+com.sakib.blackbox.app-pngs-0 C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\generated\res\pngs\release
+com.sakib.blackbox.app-resValues-1 C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\generated\res\resValues\release
+com.sakib.blackbox.app-packageReleaseResources-2 C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.sakib.blackbox.app-packageReleaseResources-3 C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.sakib.blackbox.app-merged-not-compiled-resources-4 C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\merged-not-compiled-resources\release
+com.sakib.blackbox.app-release-5 C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.sakib.blackbox.app-main-6 C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\res
+com.sakib.blackbox.app-release-7 C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\release\res

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BlackBox</string>
+    <string name="svc_desc">Lets BlackBox detect which app is opened so it can ask for your unlock before showing it.</string>
+</resources>

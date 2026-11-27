@@ -1,0 +1,134 @@
+[
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_new_folder.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_new_folder.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_edit.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_check.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_chevron.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_chevron.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_folder.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_folder.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_image.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_image.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_tune.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_tune.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/mipmap-anydpi-v26_ic_calc.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/mipmap-anydpi-v26/ic_calc.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_trash.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_trash.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_backspace.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_backspace.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_mail.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_mail.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable-nodpi_ic_launcher_fg.png.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable-nodpi/ic_launcher_fg.png"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_play.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/xml_accessibility_config.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/xml/accessibility_config.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_more.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_more.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_move.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_move.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_info.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_file.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_file.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_share.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_shield.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_shield.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_delete_forever.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_delete_forever.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable-nodpi_ic_calc_fg.png.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable-nodpi/ic_calc_fg.png"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_close.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_search.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_key.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_key.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_view.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_view.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_select_all.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_select_all.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_dlg_bg.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/dlg_bg.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_lock.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_history.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_sort.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_sort.xml"
+    },
+    {
+        "merged": "com.sakib.blackbox.app-debug-4:/drawable_ic_restore.xml.flat",
+        "source": "com.sakib.blackbox.app-main-6:/drawable/ic_restore.xml"
+    }
+]

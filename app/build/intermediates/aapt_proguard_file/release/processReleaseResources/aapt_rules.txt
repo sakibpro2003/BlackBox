@@ -1,0 +1,9 @@
+-keep class com.sakib.blackbox.AboutActivity { <init>(); }
+-keep class com.sakib.blackbox.AppLockActivity { <init>(); }
+-keep class com.sakib.blackbox.AppLockService { <init>(); }
+-keep class com.sakib.blackbox.LockActivity { <init>(); }
+-keep class com.sakib.blackbox.MainActivity { <init>(); }
+-keep class com.sakib.blackbox.SettingsActivity { <init>(); }
+-keep class com.sakib.blackbox.ShareReceiverActivity { <init>(); }
+-keep class com.sakib.blackbox.VaultProvider { <init>(); }
+-keep class com.sakib.blackbox.ViewerActivity { <init>(); }
