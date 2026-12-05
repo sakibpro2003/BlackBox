@@ -1,18 +1,18 @@
-com.sakib.blackbox.SettingsActivity
-com.sakib.blackbox.ViewerActivity
-com.sakib.blackbox.AppLockService
-com.sakib.blackbox.LockActivity
-com.sakib.blackbox.VaultProvider
-com.sakib.blackbox.AppLockActivity
 com.sakib.blackbox.MainActivity
-com.sakib.blackbox.ShareReceiverActivity
+com.sakib.blackbox.LockActivity
+com.sakib.blackbox.AppLockService
+com.sakib.blackbox.SettingsActivity
 com.sakib.blackbox.AboutActivity
-com.sakib.blackbox.AboutActivity: AboutActivity()
-com.sakib.blackbox.AppLockService: AppLockService()
-com.sakib.blackbox.AppLockActivity: AppLockActivity()
+com.sakib.blackbox.AppLockActivity
+com.sakib.blackbox.ShareReceiverActivity
+com.sakib.blackbox.ViewerActivity
+com.sakib.blackbox.VaultProvider
+com.sakib.blackbox.ShareReceiverActivity: ShareReceiverActivity()
+com.sakib.blackbox.MainActivity: MainActivity()
 com.sakib.blackbox.LockActivity: LockActivity()
 com.sakib.blackbox.ViewerActivity: ViewerActivity()
-com.sakib.blackbox.VaultProvider: VaultProvider()
-com.sakib.blackbox.MainActivity: MainActivity()
+com.sakib.blackbox.AppLockActivity: AppLockActivity()
 com.sakib.blackbox.SettingsActivity: SettingsActivity()
-com.sakib.blackbox.ShareReceiverActivity: ShareReceiverActivity()
+com.sakib.blackbox.AppLockService: AppLockService()
+com.sakib.blackbox.AboutActivity: AboutActivity()
+com.sakib.blackbox.VaultProvider: VaultProvider()

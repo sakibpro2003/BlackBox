@@ -46,7 +46,8 @@ public class AppLockActivity extends Activity {
     private BaseAdapter adapter;
     private TextView svcRow, battRow, defRow;
     private Set<String> locked;
-    private View bMore;
+    private LinearLayout root, gate;
+    private ListView lv;
 
     @Override
     protected void onCreate(Bundle b) {
@@ -54,7 +55,7 @@ public class AppLockActivity extends Activity {
         U.setup(this, true);
         locked = Prefs.locked(this);
 
-        LinearLayout root = new LinearLayout(this);
+        root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(U.BG);
         root.setFitsSystemWindows(true);
@@ -68,12 +69,20 @@ public class AppLockActivity extends Activity {
         title.setSingleLine();
         title.setGravity(Gravity.CENTER_VERTICAL);
         h.addView(title, new LinearLayout.LayoutParams(0, U.dp(this, 56), 1f));
-        bMore = U.iconBtn(this, R.drawable.ic_more);
+        View bMore = U.iconBtn(this, R.drawable.ic_more);
         bMore.setOnClickListener(this::menu);
         h.addView(bMore, U.iconLp(this));
         root.addView(h, new LinearLayout.LayoutParams(-1, -2));
 
-        ListView lv = new ListView(this);
+        setContentView(root);
+    }
+
+    private void buildList() {
+        if (lv != null) {
+            lv.setVisibility(View.VISIBLE);
+            return;
+        }
+        lv = new ListView(this);
         lv.setBackgroundColor(U.BG);
         lv.setDivider(null);
         lv.setCacheColorHint(0);
@@ -126,8 +135,38 @@ public class AppLockActivity extends Activity {
             return true;
         });
         root.addView(lv, new LinearLayout.LayoutParams(-1, 0, 1f));
-        setContentView(root);
         loadApps();
+    }
+
+    private void showGate() {
+        if (gate != null) {
+            gate.setVisibility(View.VISIBLE);
+            if (lv != null) lv.setVisibility(View.GONE);
+            prompt();
+            return;
+        }
+        gate = new LinearLayout(this);
+        gate.setOrientation(LinearLayout.VERTICAL);
+        gate.setGravity(Gravity.CENTER);
+        gate.setBackgroundColor(U.BG);
+        TextView gt = U.tv(this, "Locked", 24, U.FG);
+        gt.setTypeface(Typeface.DEFAULT_BOLD);
+        gt.setPadding(0, 0, 0, U.dp(this, 16));
+        gate.addView(gt);
+        TextView gbtn = U.btn(this, "Unlock");
+        gbtn.setBackground(U.round(this, U.FG, 28));
+        gbtn.setTextColor(U.BG);
+        gbtn.setTypeface(Typeface.DEFAULT_BOLD);
+        gbtn.setPadding(U.dp(this, 36), U.dp(this, 12), U.dp(this, 36), U.dp(this, 12));
+        gbtn.setOnClickListener(v -> prompt());
+        gate.addView(gbtn);
+        root.addView(gate, new LinearLayout.LayoutParams(-1, 0, 1f));
+        prompt();
+    }
+
+    private void hideGate() {
+        if (gate != null) gate.setVisibility(View.GONE);
+        buildList();
     }
 
     private void menu(View anchor) {
@@ -146,7 +185,7 @@ public class AppLockActivity extends Activity {
                     break;
                 case 3:
                     MainActivity.unlocked = false;
-                    prompt();
+                    showGate();
                     break;
             }
             return true;
@@ -158,10 +197,11 @@ public class AppLockActivity extends Activity {
     protected void onResume() {
         super.onResume();
         if (!MainActivity.fresh(this)) {
-            prompt();
+            showGate();
             return;
         }
         MainActivity.leftAt = System.currentTimeMillis();
+        hideGate();
         refreshHead();
     }
 
@@ -175,8 +215,9 @@ public class AppLockActivity extends Activity {
         Auth.prompt(this, "Unlock BlackBox", () -> {
             MainActivity.unlocked = true;
             MainActivity.leftAt = System.currentTimeMillis();
+            hideGate();
             refreshHead();
-        }, this::finish);
+        }, () -> { });
     }
 
     private TextView headRow(LinearLayout parent, Runnable click) {

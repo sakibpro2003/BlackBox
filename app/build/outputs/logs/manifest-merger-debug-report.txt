@@ -66,7 +66,7 @@ ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManife
 	android:exported
 		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:30:13-36
 	android:targetActivity
-		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:33:13-51
+		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:33:13-54
 	android:icon
 		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:31:13-47
 	android:name
@@ -82,7 +82,7 @@ ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManife
 	android:exported
 		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:43:13-36
 	android:targetActivity
-		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:46:13-51
+		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:46:13-54
 	android:icon
 		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:44:13-43
 	android:name
@@ -138,9 +138,9 @@ ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManife
 	android:name
 		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:78:19-51
 activity#com.sakib.blackbox.AppLockActivity
-ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:79:9-78
+ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:79:9-77
 	android:exported
-		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:79:51-75
+		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:79:51-74
 	android:name
 		ADDED from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\src\main\AndroidManifest.xml:79:19-50
 activity#com.sakib.blackbox.AboutActivity
