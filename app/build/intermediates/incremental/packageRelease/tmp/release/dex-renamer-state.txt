@@ -1,4 +1,4 @@
-#Fri Nov 27 17:01:27 BDT 2026
+#Sat Dec 05 16:06:40 BDT 2026
 base.0=C\:\\Users\\sakib\\Downloads\\BlackBox\\BlackBox\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
 path.0=classes.dex
 renamed.0=classes.dex

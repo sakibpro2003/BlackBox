@@ -3,8 +3,8 @@
 # min_api: 30
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.2"}
-# pg_map_id: ee17ec1
-# pg_map_hash: SHA-256 ee17ec148405a4b4734085038a2dfd69f1c9b2b096ffa2a580825941aa0cb9cc
+# pg_map_id: 0b397bc
+# pg_map_hash: SHA-256 0b397bce8f3ac1e0f9f4746254b26e3719dbc66a04ac5a9992a6a1591b69114b
 com.sakib.blackbox.AboutActivity -> com.sakib.blackbox.AboutActivity:
 # {"id":"sourceFile","fileName":"AboutActivity.java"}
     int $r8$clinit -> a
@@ -65,200 +65,318 @@ com.sakib.blackbox.AboutActivity$$ExternalSyntheticLambda0 -> a.a:
       # {"id":"com.android.tools.r8.synthesized"}
     0:7:void a.AboutActivity$$ExternalSyntheticLambda0.<init>(android.app.Activity,int):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    7:14:void com.sakib.blackbox.LockActivity.lambda$onCreate$0(android.view.View):48:48 -> onClick
-    7:14:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    8:15:void com.sakib.blackbox.LockActivity.lambda$onCreate$0(android.view.View):48:48 -> onClick
+    8:15:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
       # {"id":"com.android.tools.r8.synthesized"}
-    15:23:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0:0 -> onClick
-    24:40:void com.sakib.blackbox.AboutActivity.lambda$onCreate$0(android.view.View):65:65 -> onClick
-    24:40:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
-    41:47:void com.sakib.blackbox.AboutActivity.lambda$onCreate$0(android.view.View):67:67 -> onClick
-    41:47:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    16:24:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0:0 -> onClick
+    25:29:void com.sakib.blackbox.AppLockActivity.menu(android.view.View):134:134 -> onClick
+    25:29:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    30:39:void com.sakib.blackbox.AppLockActivity.menu(android.view.View):135:135 -> onClick
+    30:39:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    40:49:void com.sakib.blackbox.AppLockActivity.menu(android.view.View):136:136 -> onClick
+    40:49:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    50:59:void com.sakib.blackbox.AppLockActivity.menu(android.view.View):137:137 -> onClick
+    50:59:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    60:67:void com.sakib.blackbox.AppLockActivity.menu(android.view.View):138:138 -> onClick
+    60:67:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    68:71:void com.sakib.blackbox.AppLockActivity.menu(android.view.View):154:154 -> onClick
+    68:71:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    72:80:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0:0 -> onClick
+    81:97:void com.sakib.blackbox.AboutActivity.lambda$onCreate$0(android.view.View):65:65 -> onClick
+    81:97:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
+    98:103:void com.sakib.blackbox.AboutActivity.lambda$onCreate$0(android.view.View):67:67 -> onClick
+    98:103:void a.AboutActivity$$ExternalSyntheticLambda0.onClick(android.view.View):0 -> onClick
 com.sakib.blackbox.AppLockActivity -> com.sakib.blackbox.AppLockActivity:
 # {"id":"sourceFile","fileName":"AppLockActivity.java"}
     java.util.ArrayList apps -> a
     android.widget.BaseAdapter adapter -> b
-      # {"id":"com.android.tools.r8.residualsignature","signature":"La/j;"}
+      # {"id":"com.android.tools.r8.residualsignature","signature":"La/k;"}
     android.widget.TextView svcRow -> c
     android.widget.TextView battRow -> d
     android.widget.TextView defRow -> e
     java.util.Set locked -> f
       # {"id":"com.android.tools.r8.residualsignature","signature":"Ljava/util/HashSet;"}
-    java.lang.String[] T_L -> g
-    long[] T_V -> h
-    java.lang.String[] G_L -> i
-    long[] G_V -> j
-    java.lang.String[] ESSENTIAL -> k
-    0:18:void <clinit>():36:36 -> <clinit>
-    19:25:void <clinit>():37:37 -> <clinit>
-    26:42:void <clinit>():38:38 -> <clinit>
-    43:49:void <clinit>():39:39 -> <clinit>
-    50:65:void <clinit>():40:40 -> <clinit>
-    0:2:void <init>():30:30 -> <init>
-    3:10:void <init>():44:44 -> <init>
-    6:15:java.lang.String fmt(long):167:167 -> a
-    16:36:java.lang.String fmt(long):168:168 -> a
-    37:55:java.lang.String fmt(long):169:169 -> a
-    0:10:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):130:130 -> b
-    11:32:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):131:131 -> b
-    33:39:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):132:132 -> b
-    40:48:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):133:133 -> b
-    49:56:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):134:134 -> b
-    57:77:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):135:135 -> b
-    78:81:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):136:136 -> b
-    0:1:void refreshHead():147:147 -> c
-    2:13:boolean serviceOn(android.content.Context):141:141 -> c
-    2:13:void refreshHead():147 -> c
-    14:40:boolean serviceOn(android.content.Context):143:143 -> c
-    14:40:void refreshHead():147 -> c
-    41:43:void refreshHead():148:148 -> c
-    44:45:void refreshHead():149:149 -> c
-    46:48:void refreshHead():147:147 -> c
-    49:58:void refreshHead():150:150 -> c
-    59:71:void refreshHead():151:151 -> c
-    72:78:void refreshHead():152:152 -> c
-    79:80:void refreshHead():153:153 -> c
-    81:83:void refreshHead():152:152 -> c
-    84:92:void refreshHead():154:154 -> c
-    93:105:long com.sakib.blackbox.Prefs.globalTimeout(android.content.Context):61:61 -> c
-    93:105:void refreshHead():154 -> c
-    106:120:void refreshHead():154:154 -> c
-    0:2:void onCreate(android.os.Bundle):51:51 -> onCreate
-    3:5:void onCreate(android.os.Bundle):52:52 -> onCreate
+    android.view.View bMore -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Landroid/widget/FrameLayout;"}
+    java.lang.String[] T_L -> h
+    long[] T_V -> i
+    java.lang.String[] G_L -> j
+    long[] G_V -> k
+    java.lang.String[] ESSENTIAL -> l
+    0:18:void <clinit>():37:37 -> <clinit>
+    19:25:void <clinit>():38:38 -> <clinit>
+    26:42:void <clinit>():39:39 -> <clinit>
+    43:49:void <clinit>():40:40 -> <clinit>
+    50:65:void <clinit>():41:41 -> <clinit>
+    0:2:void <init>():31:31 -> <init>
+    3:10:void <init>():45:45 -> <init>
+    6:15:java.lang.String fmt(long):221:221 -> a
+    16:36:java.lang.String fmt(long):222:222 -> a
+    37:55:java.lang.String fmt(long):223:223 -> a
+    0:10:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):183:183 -> b
+    11:32:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):184:184 -> b
+    33:39:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):185:185 -> b
+    40:48:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):186:186 -> b
+    49:56:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):187:187 -> b
+    57:77:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):188:188 -> b
+    78:81:android.widget.TextView headRow(android.widget.LinearLayout,java.lang.Runnable):189:189 -> b
+    0:4:void refreshHead():200:200 -> c
+    5:16:boolean serviceOn(android.content.Context):194:194 -> c
+    5:16:void refreshHead():201 -> c
+    17:43:boolean serviceOn(android.content.Context):196:196 -> c
+    17:43:void refreshHead():201 -> c
+    44:46:void refreshHead():202:202 -> c
+    47:48:void refreshHead():203:203 -> c
+    49:51:void refreshHead():201:201 -> c
+    52:61:void refreshHead():204:204 -> c
+    62:74:void refreshHead():205:205 -> c
+    75:81:void refreshHead():206:206 -> c
+    82:83:void refreshHead():207:207 -> c
+    84:86:void refreshHead():206:206 -> c
+    87:95:void refreshHead():208:208 -> c
+    96:108:long com.sakib.blackbox.Prefs.globalTimeout(android.content.Context):61:61 -> c
+    96:108:void refreshHead():208 -> c
+    109:123:void refreshHead():208:208 -> c
+    0:2:void onCreate(android.os.Bundle):53:53 -> onCreate
+    3:5:void onCreate(android.os.Bundle):54:54 -> onCreate
     6:25:java.util.Set com.sakib.blackbox.Prefs.locked(android.content.Context):72:72 -> onCreate
-    6:25:void onCreate(android.os.Bundle):53 -> onCreate
-    26:27:void onCreate(android.os.Bundle):53:53 -> onCreate
-    28:33:void onCreate(android.os.Bundle):55:55 -> onCreate
-    34:38:void onCreate(android.os.Bundle):56:56 -> onCreate
-    39:42:void onCreate(android.os.Bundle):57:57 -> onCreate
-    43:46:void onCreate(android.os.Bundle):58:58 -> onCreate
-    47:49:void onCreate(android.os.Bundle):59:59 -> onCreate
-    50:54:void onCreate(android.os.Bundle):61:61 -> onCreate
-    55:57:void onCreate(android.os.Bundle):62:62 -> onCreate
-    58:66:void onCreate(android.os.Bundle):63:63 -> onCreate
-    67:73:void onCreate(android.os.Bundle):64:64 -> onCreate
-    74:94:void onCreate(android.os.Bundle):65:65 -> onCreate
-    95:97:void onCreate(android.os.Bundle):66:66 -> onCreate
-    98:109:void onCreate(android.os.Bundle):67:67 -> onCreate
-    110:121:void onCreate(android.os.Bundle):68:68 -> onCreate
-    122:133:void onCreate(android.os.Bundle):69:69 -> onCreate
-    134:143:void onCreate(android.os.Bundle):72:72 -> onCreate
-    144:151:void onCreate(android.os.Bundle):79:79 -> onCreate
-    152:159:void onCreate(android.os.Bundle):80:80 -> onCreate
-    160:180:void onCreate(android.os.Bundle):81:81 -> onCreate
-    181:183:void onCreate(android.os.Bundle):82:82 -> onCreate
-    184:186:void onCreate(android.os.Bundle):83:83 -> onCreate
-    187:194:void onCreate(android.os.Bundle):85:85 -> onCreate
-    195:197:void onCreate(android.os.Bundle):91:91 -> onCreate
-    198:205:void onCreate(android.os.Bundle):92:92 -> onCreate
-    206:213:void onCreate(android.os.Bundle):101:101 -> onCreate
-    214:216:void onCreate(android.os.Bundle):112:112 -> onCreate
-    217:227:void loadApps():173:173 -> onCreate
-    217:227:void onCreate(android.os.Bundle):113 -> onCreate
-    228:231:void loadApps():194:194 -> onCreate
-    228:231:void onCreate(android.os.Bundle):113 -> onCreate
-    0:5:void onPause():125:125 -> onPause
-    6:9:void onPause():126:126 -> onPause
-    0:2:void onResume():118:118 -> onResume
-    3:12:void onResume():119:119 -> onResume
-    13:16:void onResume():120:120 -> onResume
+    6:25:void onCreate(android.os.Bundle):55 -> onCreate
+    26:27:void onCreate(android.os.Bundle):55:55 -> onCreate
+    28:33:void onCreate(android.os.Bundle):57:57 -> onCreate
+    34:38:void onCreate(android.os.Bundle):58:58 -> onCreate
+    39:41:void onCreate(android.os.Bundle):59:59 -> onCreate
+    42:44:void onCreate(android.os.Bundle):60:60 -> onCreate
+    45:51:void onCreate(android.os.Bundle):63:63 -> onCreate
+    52:56:void onCreate(android.os.Bundle):64:64 -> onCreate
+    57:81:void onCreate(android.os.Bundle):65:65 -> onCreate
+    82:90:void onCreate(android.os.Bundle):66:66 -> onCreate
+    91:95:void onCreate(android.os.Bundle):67:67 -> onCreate
+    96:98:void onCreate(android.os.Bundle):68:68 -> onCreate
+    99:101:void onCreate(android.os.Bundle):69:69 -> onCreate
+    102:121:void onCreate(android.os.Bundle):70:70 -> onCreate
+    122:127:void onCreate(android.os.Bundle):71:71 -> onCreate
+    128:136:void onCreate(android.os.Bundle):72:72 -> onCreate
+    137:145:void onCreate(android.os.Bundle):73:73 -> onCreate
+    146:154:void onCreate(android.os.Bundle):74:74 -> onCreate
+    155:159:void onCreate(android.os.Bundle):76:76 -> onCreate
+    160:163:void onCreate(android.os.Bundle):77:77 -> onCreate
+    164:166:void onCreate(android.os.Bundle):78:78 -> onCreate
+    167:169:void onCreate(android.os.Bundle):79:79 -> onCreate
+    170:174:void onCreate(android.os.Bundle):81:81 -> onCreate
+    175:177:void onCreate(android.os.Bundle):82:82 -> onCreate
+    178:189:void onCreate(android.os.Bundle):83:83 -> onCreate
+    190:201:void onCreate(android.os.Bundle):84:84 -> onCreate
+    202:213:void onCreate(android.os.Bundle):85:85 -> onCreate
+    214:223:void onCreate(android.os.Bundle):88:88 -> onCreate
+    224:228:void onCreate(android.os.Bundle):95:95 -> onCreate
+    229:237:void onCreate(android.os.Bundle):96:96 -> onCreate
+    238:258:void onCreate(android.os.Bundle):97:97 -> onCreate
+    259:261:void onCreate(android.os.Bundle):98:98 -> onCreate
+    262:264:void onCreate(android.os.Bundle):99:99 -> onCreate
+    265:272:void onCreate(android.os.Bundle):101:101 -> onCreate
+    273:275:void onCreate(android.os.Bundle):107:107 -> onCreate
+    276:283:void onCreate(android.os.Bundle):108:108 -> onCreate
+    284:291:void onCreate(android.os.Bundle):117:117 -> onCreate
+    292:299:void onCreate(android.os.Bundle):128:128 -> onCreate
+    300:302:void onCreate(android.os.Bundle):129:129 -> onCreate
+    303:313:void loadApps():227:227 -> onCreate
+    303:313:void onCreate(android.os.Bundle):130 -> onCreate
+    314:317:void loadApps():248:248 -> onCreate
+    314:317:void onCreate(android.os.Bundle):130 -> onCreate
+    0:5:void onPause():170:170 -> onPause
+    6:9:void onPause():171:171 -> onPause
+    0:2:void onResume():159:159 -> onResume
+    3:8:void onResume():160:160 -> onResume
+    9:26:void prompt():175:175 -> onResume
+    9:26:void onResume():161 -> onResume
+    27:32:void onResume():164:164 -> onResume
+    33:36:void onResume():165:165 -> onResume
 com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda0 -> a.b:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.AppLockActivity$$ExternalSyntheticLambda0.$r8$classId -> a
       # {"id":"com.android.tools.r8.synthesized"}
-    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$1$37d8722251472d1ab7c34ea35bf06cbc42e9dd095c789715e5af8c07e7f3f17d$0.f$0 -> b
+    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$1$209c99dac51c9c3748832d80c1d880db032c9f93611bb22a9ca31a27101d9c65$0.f$0 -> b
       # {"id":"com.android.tools.r8.synthesized"}
     0:7:void a.AppLockActivity$$ExternalSyntheticLambda0.<init>(com.sakib.blackbox.AppLockActivity,int):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    10:13:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():174:174 -> run
-    10:13:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    9:13:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():89:89 -> run
+    9:13:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
       # {"id":"com.android.tools.r8.synthesized"}
-    14:26:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():175:175 -> run
-    14:26:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    27:30:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():176:176 -> run
-    27:30:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    31:35:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():177:177 -> run
-    31:35:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    36:51:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():178:178 -> run
-    36:51:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    52:55:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():179:179 -> run
-    52:55:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    56:72:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():180:180 -> run
-    56:72:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    73:74:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():181:181 -> run
-    73:74:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    75:77:void com.sakib.blackbox.AppLockActivity$App.<init>():0:0 -> run
-    75:77:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():181 -> run
-    75:77:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    78:79:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():182:182 -> run
-    78:79:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    80:89:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():183:183 -> run
-    80:89:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    90:95:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():184:184 -> run
-    90:95:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    96:99:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():185:185 -> run
-    96:99:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    100:108:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():187:187 -> run
-    100:108:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    109:117:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$9():188:188 -> run
-    109:117:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    118:122:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():73:73 -> run
-    118:122:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    123:125:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
-    126:135:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():73:73 -> run
-    126:135:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    136:137:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():74:74 -> run
-    136:137:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    138:159:void com.sakib.blackbox.Prefs.locked(android.content.Context,java.util.Set):75:75 -> run
-    138:159:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():74 -> run
-    138:159:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    160:169:void com.sakib.blackbox.AppLockActivity.sortApps():198:198 -> run
-    160:169:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():75 -> run
-    160:169:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    170:174:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():76:76 -> run
-    170:174:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    175:180:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():77:77 -> run
-    175:180:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    181:185:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
-    186:203:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$2():69:69 -> run
-    186:203:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    204:207:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$2():70:70 -> run
-    204:207:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    208:211:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$2():71:71 -> run
-    208:211:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    212:216:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
-    217:227:void com.sakib.blackbox.AppLockActivity.askBattery():159:159 -> run
-    217:227:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    228:245:void com.sakib.blackbox.AppLockActivity.askBattery():160:160 -> run
-    228:245:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    246:249:void com.sakib.blackbox.AppLockActivity.askBattery():159:159 -> run
-    246:249:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    250:260:void com.sakib.blackbox.AppLockActivity.askBattery():162:162 -> run
-    250:260:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
-    261:265:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
-    266:277:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$0():67:67 -> run
-    266:277:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    14:16:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
+    17:25:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():89:89 -> run
+    17:25:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    26:27:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():90:90 -> run
+    26:27:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    28:49:void com.sakib.blackbox.Prefs.locked(android.content.Context,java.util.Set):75:75 -> run
+    28:49:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():90 -> run
+    28:49:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    50:59:void com.sakib.blackbox.AppLockActivity.sortApps():252:252 -> run
+    50:59:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():91 -> run
+    50:59:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    60:64:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():92:92 -> run
+    60:64:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    65:70:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$3():93:93 -> run
+    65:70:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    71:75:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
+    76:93:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$2():85:85 -> run
+    76:93:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    94:97:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$2():86:86 -> run
+    94:97:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    98:101:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$2():87:87 -> run
+    98:101:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    102:106:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
+    107:117:void com.sakib.blackbox.AppLockActivity.askBattery():213:213 -> run
+    107:117:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    118:135:void com.sakib.blackbox.AppLockActivity.askBattery():214:214 -> run
+    118:135:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    136:139:void com.sakib.blackbox.AppLockActivity.askBattery():213:213 -> run
+    136:139:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    140:150:void com.sakib.blackbox.AppLockActivity.askBattery():216:216 -> run
+    140:150:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    151:155:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
+    156:166:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$0():83:83 -> run
+    156:166:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    167:172:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
+    173:176:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():228:228 -> run
+    173:176:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    177:189:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():229:229 -> run
+    177:189:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    190:193:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():230:230 -> run
+    190:193:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    194:198:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():231:231 -> run
+    194:198:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    199:214:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():232:232 -> run
+    199:214:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    215:218:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():233:233 -> run
+    215:218:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    219:235:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():234:234 -> run
+    219:235:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    236:237:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():235:235 -> run
+    236:237:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    238:240:void com.sakib.blackbox.AppLockActivity$App.<init>():0:0 -> run
+    238:240:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():235 -> run
+    238:240:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    241:242:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():236:236 -> run
+    241:242:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    243:252:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():237:237 -> run
+    243:252:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    253:258:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():238:238 -> run
+    253:258:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    259:262:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():239:239 -> run
+    259:262:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    263:271:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():241:241 -> run
+    263:271:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    272:280:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$11():242:242 -> run
+    272:280:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    281:285:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0:0 -> run
+    286:287:void com.sakib.blackbox.AppLockActivity.lambda$prompt$8():176:176 -> run
+    286:287:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    288:293:void com.sakib.blackbox.AppLockActivity.lambda$prompt$8():177:177 -> run
+    288:293:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
+    294:297:void com.sakib.blackbox.AppLockActivity.lambda$prompt$8():178:178 -> run
+    294:297:void a.AppLockActivity$$ExternalSyntheticLambda0.run():0 -> run
 com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda10 -> a.c:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    int a.AppLockActivity$$ExternalSyntheticLambda10.$r8$classId -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.Runnable com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$599007b939182a784699d000a35c10fa99e1e5d2ee1b11003ccab2d380e23fb9$0.f$0 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:7:void a.AppLockActivity$$ExternalSyntheticLambda10.<init>(java.lang.Runnable,int):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    9:12:void com.sakib.blackbox.SettingsActivity.lambda$row$19(java.lang.Runnable,android.view.View):170:170 -> onClick
+    9:12:void a.AppLockActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}
+    13:14:void a.AppLockActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0:0 -> onClick
+    15:19:void com.sakib.blackbox.AppLockActivity.lambda$headRow$9(java.lang.Runnable,android.view.View):186:186 -> onClick
+    15:19:void a.AppLockActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
+com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda12 -> a.d:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    int a.AppLockActivity$$ExternalSyntheticLambda12.$r8$classId -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$e94ebdfebf921e1956eb1768fc3e1702f7e9869fb181a92296097fa6c433b172$0.f$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Landroid/app/Activity;"}
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:7:void a.AppLockActivity$$ExternalSyntheticLambda12.<init>(android.app.Activity,int):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    14:24:void com.sakib.blackbox.SettingsActivity.restoreAll():120:120 -> onClick
+    14:24:void com.sakib.blackbox.SettingsActivity.lambda$build$13(android.content.DialogInterface,int):109 -> onClick
+    14:24:void a.AppLockActivity$$ExternalSyntheticLambda12.onClick(android.content.DialogInterface,int):0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}
+    25:28:void com.sakib.blackbox.SettingsActivity.restoreAll():126:126 -> onClick
+    25:28:void com.sakib.blackbox.SettingsActivity.lambda$build$13(android.content.DialogInterface,int):109 -> onClick
+    25:28:void a.AppLockActivity$$ExternalSyntheticLambda12.onClick(android.content.DialogInterface,int):0 -> onClick
+    29:35:void a.AppLockActivity$$ExternalSyntheticLambda12.onClick(android.content.DialogInterface,int):0:0 -> onClick
+    36:39:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$1(android.content.DialogInterface,int):86:86 -> onClick
+    36:39:void a.AppLockActivity$$ExternalSyntheticLambda12.onClick(android.content.DialogInterface,int):0 -> onClick
+    40:56:void com.sakib.blackbox.Prefs.globalTimeout(android.content.Context,long):62:62 -> onClick
+    40:56:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$1(android.content.DialogInterface,int):86 -> onClick
+    40:56:void a.AppLockActivity$$ExternalSyntheticLambda12.onClick(android.content.DialogInterface,int):0 -> onClick
+    57:65:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$1(android.content.DialogInterface,int):86:86 -> onClick
+    57:65:void a.AppLockActivity$$ExternalSyntheticLambda12.onClick(android.content.DialogInterface,int):0 -> onClick
+com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda13 -> a.e:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    int a.AppLockActivity$$ExternalSyntheticLambda13.$r8$classId -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$eca608a333ff005dff4c3a6d07cfe2207b0aaa0f18b11097cffa48a0d448da6c$0.f$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Landroid/view/KeyEvent$Callback;"}
+      # {"id":"com.android.tools.r8.synthesized"}
+    com.sakib.blackbox.AppLockActivity$App com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$eca608a333ff005dff4c3a6d07cfe2207b0aaa0f18b11097cffa48a0d448da6c$0.f$1 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ljava/lang/Object;"}
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:9:void a.AppLockActivity$$ExternalSyntheticLambda13.<init>(android.view.KeyEvent$Callback,java.lang.Object,int):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    16:20:void com.sakib.blackbox.SettingsActivity.lambda$choose$18(com.sakib.blackbox.SettingsActivity$IntCb,android.content.DialogInterface,int):138:138 -> onClick
+    16:20:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}
+    21:24:void com.sakib.blackbox.SettingsActivity.lambda$choose$18(com.sakib.blackbox.SettingsActivity$IntCb,android.content.DialogInterface,int):139:139 -> onClick
+    21:24:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+    25:31:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0:0 -> onClick
+    32:45:void com.sakib.blackbox.MainActivity.lambda$moveDialog$26(java.util.ArrayList,android.content.DialogInterface,int):808:808 -> onClick
+    32:45:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+    46:47:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0:0 -> onClick
+    48:61:void com.sakib.blackbox.MainActivity.lambda$ask$18(android.widget.EditText,java.util.function.Consumer,android.content.DialogInterface,int):609:609 -> onClick
+    48:61:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+    62:89:void com.sakib.blackbox.MainActivity.lambda$ask$18(android.widget.EditText,java.util.function.Consumer,android.content.DialogInterface,int):610:610 -> onClick
+    62:89:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+    90:96:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0:0 -> onClick
+    97:104:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):123:123 -> onClick
+    97:104:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+    105:116:void com.sakib.blackbox.Prefs.appTimeout(android.content.Context,java.lang.String,long):66:66 -> onClick
+    105:116:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):123 -> onClick
+    105:116:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+    117:151:void com.sakib.blackbox.Prefs.appTimeout(android.content.Context,java.lang.String,long):67:67 -> onClick
+    117:151:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):123 -> onClick
+    117:151:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+    152:154:void com.sakib.blackbox.Prefs.appTimeout(android.content.Context,java.lang.String,long):68:68 -> onClick
+    152:154:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):123 -> onClick
+    152:154:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+    155:161:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):124:124 -> onClick
+    155:161:void a.AppLockActivity$$ExternalSyntheticLambda13.onClick(android.content.DialogInterface,int):0 -> onClick
+com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda14 -> a.f:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$f1eaece0daa2e7294f5730938adc079528448c2fc642ca9b6fc354f86d03a7d1$0.f$0 -> a
       # {"id":"com.android.tools.r8.synthesized"}
-    0:5:void a.AppLockActivity$$ExternalSyntheticLambda10.<init>(com.sakib.blackbox.AppLockActivity):0:0 -> <init>
+    0:5:void a.AppLockActivity$$ExternalSyntheticLambda14.<init>(com.sakib.blackbox.AppLockActivity):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    4:29:int com.sakib.blackbox.AppLockActivity.lambda$sortApps$10(com.sakib.blackbox.AppLockActivity$App,com.sakib.blackbox.AppLockActivity$App):199:199 -> compare
+    4:29:int com.sakib.blackbox.AppLockActivity.lambda$sortApps$12(com.sakib.blackbox.AppLockActivity$App,com.sakib.blackbox.AppLockActivity$App):253:253 -> compare
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/Object;Ljava/lang/Object;)I"}
-    30:38:int com.sakib.blackbox.AppLockActivity.lambda$sortApps$10(com.sakib.blackbox.AppLockActivity$App,com.sakib.blackbox.AppLockActivity$App):201:201 -> compare
-com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda11 -> a.d:
+    30:38:int com.sakib.blackbox.AppLockActivity.lambda$sortApps$12(com.sakib.blackbox.AppLockActivity$App,com.sakib.blackbox.AppLockActivity$App):255:255 -> compare
+com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda15 -> a.g:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
-    int a.AppLockActivity$$ExternalSyntheticLambda11.$r8$classId -> a
+    int a.AppLockActivity$$ExternalSyntheticLambda15.$r8$classId -> a
       # {"id":"com.android.tools.r8.synthesized"}
-    java.util.ArrayList com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$3$3f553adfd392d39b1f96c0f6621b07e0aca51b7cb4caae81a1b276c0d85c4334$0.f$1 -> b
+    java.util.ArrayList com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$3$71224ce85394f0ca2012259da8db250aba889589b1c6a4849b0783e45f257d1d$0.f$1 -> b
       # {"id":"com.android.tools.r8.synthesized"}
-    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$3$3f553adfd392d39b1f96c0f6621b07e0aca51b7cb4caae81a1b276c0d85c4334$0.f$0 -> c
+    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$3$71224ce85394f0ca2012259da8db250aba889589b1c6a4849b0783e45f257d1d$0.f$0 -> c
       # {"id":"com.android.tools.r8.residualsignature","signature":"Landroid/app/Activity;"}
       # {"id":"com.android.tools.r8.synthesized"}
-    0:9:void a.AppLockActivity$$ExternalSyntheticLambda11.<init>(android.app.Activity,java.util.ArrayList,int):0:0 -> <init>
+    0:9:void a.AppLockActivity$$ExternalSyntheticLambda15.<init>(android.app.Activity,java.util.ArrayList,int):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
     16:33:void com.sakib.blackbox.ShareReceiverActivity.lambda$onCreate$1(java.util.ArrayList):45:45 -> run
       # {"id":"com.android.tools.r8.residualsignature","signature":"()V"}
@@ -315,128 +433,98 @@ com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda11 -> a.d:
     233:237:void com.sakib.blackbox.ShareReceiverActivity.lambda$onCreate$1(java.util.ArrayList):45 -> run
     238:247:void com.sakib.blackbox.ShareReceiverActivity.lambda$onCreate$1(java.util.ArrayList):47:47 -> run
     248:261:void com.sakib.blackbox.MainActivity.lambda$loadList$19(java.util.ArrayList):635:635 -> run
-    262:268:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$8(java.util.ArrayList):189:189 -> run
-    269:271:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$8(java.util.ArrayList):190:190 -> run
-    272:281:void com.sakib.blackbox.AppLockActivity.sortApps():198:198 -> run
-    272:281:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$8(java.util.ArrayList):191 -> run
-    282:287:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$8(java.util.ArrayList):192:192 -> run
-com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda4 -> a.e:
-# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
-# {"id":"com.android.tools.r8.synthesized"}
-    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$1$37d8722251472d1ab7c34ea35bf06cbc42e9dd095c789715e5af8c07e7f3f17d$4.f$0 -> a
-      # {"id":"com.android.tools.r8.synthesized"}
-    android.widget.ListView com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$1$37d8722251472d1ab7c34ea35bf06cbc42e9dd095c789715e5af8c07e7f3f17d$4.f$1 -> b
-      # {"id":"com.android.tools.r8.synthesized"}
-    0:7:void a.AppLockActivity$$ExternalSyntheticLambda4.<init>(com.sakib.blackbox.AppLockActivity,android.widget.ListView):0:0 -> <init>
-      # {"id":"com.android.tools.r8.synthesized"}
-    7:15:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):93:93 -> onItemClick
-      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"}
-    16:24:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):94:94 -> onItemClick
-    25:30:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):95:95 -> onItemClick
-    31:47:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):96:96 -> onItemClick
-    48:49:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):97:97 -> onItemClick
-    50:71:void com.sakib.blackbox.Prefs.locked(android.content.Context,java.util.Set):75:75 -> onItemClick
-    50:71:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):97 -> onItemClick
-    72:79:void com.sakib.blackbox.AppLockActivity.sortApps():198:198 -> onItemClick
-    72:79:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):98 -> onItemClick
-    80:85:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):99:99 -> onItemClick
-com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda5 -> a.f:
+    262:268:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$10(java.util.ArrayList):243:243 -> run
+    269:271:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$10(java.util.ArrayList):244:244 -> run
+    272:281:void com.sakib.blackbox.AppLockActivity.sortApps():252:252 -> run
+    272:281:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$10(java.util.ArrayList):245 -> run
+    282:289:void com.sakib.blackbox.AppLockActivity.lambda$loadApps$10(java.util.ArrayList):246:246 -> run
+com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda7 -> a.h:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$1$37d8722251472d1ab7c34ea35bf06cbc42e9dd095c789715e5af8c07e7f3f17d$5.f$0 -> a
       # {"id":"com.android.tools.r8.synthesized"}
     android.widget.ListView com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$1$37d8722251472d1ab7c34ea35bf06cbc42e9dd095c789715e5af8c07e7f3f17d$5.f$1 -> b
       # {"id":"com.android.tools.r8.synthesized"}
-    0:7:void a.AppLockActivity$$ExternalSyntheticLambda5.<init>(com.sakib.blackbox.AppLockActivity,android.widget.ListView):0:0 -> <init>
+    0:7:void a.AppLockActivity$$ExternalSyntheticLambda7.<init>(com.sakib.blackbox.AppLockActivity,android.widget.ListView):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    7:15:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):102:102 -> onItemLongClick
+    7:15:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):109:109 -> onItemClick
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"}
+    16:24:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):110:110 -> onItemClick
+    25:30:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):111:111 -> onItemClick
+    31:47:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):112:112 -> onItemClick
+    48:49:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):113:113 -> onItemClick
+    50:71:void com.sakib.blackbox.Prefs.locked(android.content.Context,java.util.Set):75:75 -> onItemClick
+    50:71:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):113 -> onItemClick
+    72:79:void com.sakib.blackbox.AppLockActivity.sortApps():252:252 -> onItemClick
+    72:79:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):114 -> onItemClick
+    80:85:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$4(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):115:115 -> onItemClick
+com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda8 -> a.i:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$1$37d8722251472d1ab7c34ea35bf06cbc42e9dd095c789715e5af8c07e7f3f17d$6.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    android.widget.ListView com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$1$37d8722251472d1ab7c34ea35bf06cbc42e9dd095c789715e5af8c07e7f3f17d$6.f$1 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:7:void a.AppLockActivity$$ExternalSyntheticLambda8.<init>(com.sakib.blackbox.AppLockActivity,android.widget.ListView):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    7:15:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):118:118 -> onItemLongClick
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/widget/AdapterView;Landroid/view/View;IJ)Z"}
-    16:24:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):103:103 -> onItemLongClick
-    25:30:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):104:104 -> onItemLongClick
-    31:66:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):105:105 -> onItemLongClick
-    67:70:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):106:106 -> onItemLongClick
-    71:75:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):109:109 -> onItemLongClick
-com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda6 -> a.g:
-# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
-# {"id":"com.android.tools.r8.synthesized"}
-    int a.AppLockActivity$$ExternalSyntheticLambda6.$r8$classId -> a
-      # {"id":"com.android.tools.r8.synthesized"}
-    java.lang.Runnable com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$599007b939182a784699d000a35c10fa99e1e5d2ee1b11003ccab2d380e23fb9$0.f$0 -> b
-      # {"id":"com.android.tools.r8.synthesized"}
-    0:7:void a.AppLockActivity$$ExternalSyntheticLambda6.<init>(java.lang.Runnable,int):0:0 -> <init>
-      # {"id":"com.android.tools.r8.synthesized"}
-    9:12:void com.sakib.blackbox.SettingsActivity.lambda$row$19(java.lang.Runnable,android.view.View):170:170 -> onClick
-    9:12:void a.AppLockActivity$$ExternalSyntheticLambda6.onClick(android.view.View):0 -> onClick
-      # {"id":"com.android.tools.r8.synthesized"}
-    13:14:void a.AppLockActivity$$ExternalSyntheticLambda6.onClick(android.view.View):0:0 -> onClick
-    15:19:void com.sakib.blackbox.AppLockActivity.lambda$headRow$7(java.lang.Runnable,android.view.View):133:133 -> onClick
-    15:19:void a.AppLockActivity$$ExternalSyntheticLambda6.onClick(android.view.View):0 -> onClick
-com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda8 -> a.h:
-# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
-# {"id":"com.android.tools.r8.synthesized"}
-    int a.AppLockActivity$$ExternalSyntheticLambda8.$r8$classId -> a
-      # {"id":"com.android.tools.r8.synthesized"}
-    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$e94ebdfebf921e1956eb1768fc3e1702f7e9869fb181a92296097fa6c433b172$0.f$0 -> b
-      # {"id":"com.android.tools.r8.residualsignature","signature":"Landroid/app/Activity;"}
-      # {"id":"com.android.tools.r8.synthesized"}
-    0:7:void a.AppLockActivity$$ExternalSyntheticLambda8.<init>(android.app.Activity,int):0:0 -> <init>
-      # {"id":"com.android.tools.r8.synthesized"}
-    14:24:void com.sakib.blackbox.SettingsActivity.restoreAll():120:120 -> onClick
-    14:24:void com.sakib.blackbox.SettingsActivity.lambda$build$13(android.content.DialogInterface,int):109 -> onClick
-    14:24:void a.AppLockActivity$$ExternalSyntheticLambda8.onClick(android.content.DialogInterface,int):0 -> onClick
-      # {"id":"com.android.tools.r8.synthesized"}
-    25:28:void com.sakib.blackbox.SettingsActivity.restoreAll():126:126 -> onClick
-    25:28:void com.sakib.blackbox.SettingsActivity.lambda$build$13(android.content.DialogInterface,int):109 -> onClick
-    25:28:void a.AppLockActivity$$ExternalSyntheticLambda8.onClick(android.content.DialogInterface,int):0 -> onClick
-    29:35:void a.AppLockActivity$$ExternalSyntheticLambda8.onClick(android.content.DialogInterface,int):0:0 -> onClick
-    36:39:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$1(android.content.DialogInterface,int):70:70 -> onClick
-    36:39:void a.AppLockActivity$$ExternalSyntheticLambda8.onClick(android.content.DialogInterface,int):0 -> onClick
-    40:56:void com.sakib.blackbox.Prefs.globalTimeout(android.content.Context,long):62:62 -> onClick
-    40:56:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$1(android.content.DialogInterface,int):70 -> onClick
-    40:56:void a.AppLockActivity$$ExternalSyntheticLambda8.onClick(android.content.DialogInterface,int):0 -> onClick
-    57:65:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$1(android.content.DialogInterface,int):70:70 -> onClick
-    57:65:void a.AppLockActivity$$ExternalSyntheticLambda8.onClick(android.content.DialogInterface,int):0 -> onClick
-com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda9 -> a.i:
+    16:24:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):119:119 -> onItemLongClick
+    25:30:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):120:120 -> onItemLongClick
+    31:66:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):121:121 -> onItemLongClick
+    67:70:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):122:122 -> onItemLongClick
+    71:75:boolean com.sakib.blackbox.AppLockActivity.lambda$onCreate$6(android.widget.ListView,android.widget.AdapterView,android.view.View,int,long):125:125 -> onItemLongClick
+com.sakib.blackbox.AppLockActivity$$ExternalSyntheticLambda9 -> a.j:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.AppLockActivity$$ExternalSyntheticLambda9.$r8$classId -> a
       # {"id":"com.android.tools.r8.synthesized"}
-    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$eca608a333ff005dff4c3a6d07cfe2207b0aaa0f18b11097cffa48a0d448da6c$0.f$0 -> b
-      # {"id":"com.android.tools.r8.residualsignature","signature":"Landroid/view/KeyEvent$Callback;"}
+    com.sakib.blackbox.AppLockActivity com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$2068d8fa717c4cb84d4e4075de08580430580cc5b43ddf53a1c63c56bd23f7d7$0.f$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Landroid/app/Activity;"}
       # {"id":"com.android.tools.r8.synthesized"}
-    com.sakib.blackbox.AppLockActivity$App com.sakib.blackbox.AppLockActivity$$InternalSyntheticLambda$2$eca608a333ff005dff4c3a6d07cfe2207b0aaa0f18b11097cffa48a0d448da6c$0.f$1 -> c
-      # {"id":"com.android.tools.r8.residualsignature","signature":"Ljava/lang/Object;"}
+    0:7:void a.AppLockActivity$$ExternalSyntheticLambda9.<init>(android.app.Activity,int):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    0:9:void a.AppLockActivity$$ExternalSyntheticLambda9.<init>(android.view.KeyEvent$Callback,java.lang.Object,int):0:0 -> <init>
+    19:28:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):525:525 -> onMenuItemClick
+    19:28:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
       # {"id":"com.android.tools.r8.synthesized"}
-    16:20:void com.sakib.blackbox.SettingsActivity.lambda$choose$18(com.sakib.blackbox.SettingsActivity$IntCb,android.content.DialogInterface,int):138:138 -> onClick
-    16:20:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-      # {"id":"com.android.tools.r8.synthesized"}
-    21:24:void com.sakib.blackbox.SettingsActivity.lambda$choose$18(com.sakib.blackbox.SettingsActivity$IntCb,android.content.DialogInterface,int):139:139 -> onClick
-    21:24:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-    25:31:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0:0 -> onClick
-    32:45:void com.sakib.blackbox.MainActivity.lambda$moveDialog$26(java.util.ArrayList,android.content.DialogInterface,int):808:808 -> onClick
-    32:45:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-    46:47:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0:0 -> onClick
-    48:61:void com.sakib.blackbox.MainActivity.lambda$ask$18(android.widget.EditText,java.util.function.Consumer,android.content.DialogInterface,int):609:609 -> onClick
-    48:61:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-    62:89:void com.sakib.blackbox.MainActivity.lambda$ask$18(android.widget.EditText,java.util.function.Consumer,android.content.DialogInterface,int):610:610 -> onClick
-    62:89:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-    90:96:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0:0 -> onClick
-    97:104:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):107:107 -> onClick
-    97:104:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-    105:116:void com.sakib.blackbox.Prefs.appTimeout(android.content.Context,java.lang.String,long):66:66 -> onClick
-    105:116:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):107 -> onClick
-    105:116:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-    117:151:void com.sakib.blackbox.Prefs.appTimeout(android.content.Context,java.lang.String,long):67:67 -> onClick
-    117:151:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):107 -> onClick
-    117:151:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-    152:154:void com.sakib.blackbox.Prefs.appTimeout(android.content.Context,java.lang.String,long):68:68 -> onClick
-    152:154:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):107 -> onClick
-    152:154:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-    155:161:void com.sakib.blackbox.AppLockActivity.lambda$onCreate$5(com.sakib.blackbox.AppLockActivity$App,android.content.DialogInterface,int):108:108 -> onClick
-    155:161:void a.AppLockActivity$$ExternalSyntheticLambda9.onClick(android.content.DialogInterface,int):0 -> onClick
-com.sakib.blackbox.AppLockActivity$1 -> a.j:
+    29:30:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):532:532 -> onMenuItemClick
+    29:30:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    31:33:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):533:533 -> onMenuItemClick
+    31:33:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    34:47:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):534:534 -> onMenuItemClick
+    34:47:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    48:56:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):530:530 -> onMenuItemClick
+    48:56:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    57:67:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):529:529 -> onMenuItemClick
+    57:67:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    68:79:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):528:528 -> onMenuItemClick
+    68:79:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    80:92:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):527:527 -> onMenuItemClick
+    80:92:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    93:104:void com.sakib.blackbox.MainActivity.sortDialog():543:543 -> onMenuItemClick
+    93:104:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):526 -> onMenuItemClick
+    93:104:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    105:124:void com.sakib.blackbox.MainActivity.sortDialog():544:544 -> onMenuItemClick
+    105:124:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):526 -> onMenuItemClick
+    105:124:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    125:128:void com.sakib.blackbox.MainActivity.sortDialog():547:547 -> onMenuItemClick
+    125:128:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):526 -> onMenuItemClick
+    125:128:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    129:135:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0:0 -> onMenuItemClick
+    136:147:boolean com.sakib.blackbox.AppLockActivity.lambda$menu$7(android.view.MenuItem):139:139 -> onMenuItemClick
+    136:147:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    148:149:boolean com.sakib.blackbox.AppLockActivity.lambda$menu$7(android.view.MenuItem):148:148 -> onMenuItemClick
+    148:149:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    150:165:void com.sakib.blackbox.AppLockActivity.prompt():175:175 -> onMenuItemClick
+    150:165:boolean com.sakib.blackbox.AppLockActivity.lambda$menu$7(android.view.MenuItem):149 -> onMenuItemClick
+    150:165:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    166:174:boolean com.sakib.blackbox.AppLockActivity.lambda$menu$7(android.view.MenuItem):145:145 -> onMenuItemClick
+    166:174:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    175:184:boolean com.sakib.blackbox.AppLockActivity.lambda$menu$7(android.view.MenuItem):141:141 -> onMenuItemClick
+    175:184:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+    185:189:boolean com.sakib.blackbox.AppLockActivity.lambda$menu$7(android.view.MenuItem):142:142 -> onMenuItemClick
+    185:189:boolean a.AppLockActivity$$ExternalSyntheticLambda9.onMenuItemClick(android.view.MenuItem):0 -> onMenuItemClick
+com.sakib.blackbox.AppLockActivity$1 -> a.k:
 # {"id":"sourceFile","fileName":"AppLockActivity.java"}
     int a.AppLockActivity$1.$r8$classId -> a
       # {"id":"com.android.tools.r8.synthesized"}
@@ -445,9 +533,9 @@ com.sakib.blackbox.AppLockActivity$1 -> a.j:
     0:7:void a.AppLockActivity$1.<init>(android.app.Activity,int):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
     5:15:int com.sakib.blackbox.MainActivity$3.getCount():324:324 -> getCount
-    16:27:int getCount():86:86 -> getCount
+    16:27:int getCount():102:102 -> getCount
     5:15:java.lang.Object com.sakib.blackbox.MainActivity$3.getItem(int):325:325 -> getItem
-    16:27:java.lang.Object getItem(int):87:87 -> getItem
+    16:27:java.lang.Object getItem(int):103:103 -> getItem
     0:9:long a.AppLockActivity$1.getItemId(int):0:0 -> getItemId
       # {"id":"com.android.tools.r8.synthesized"}
     10:23:int com.sakib.blackbox.MainActivity$3.getItemViewType(int):328:328 -> getItemViewType
@@ -572,62 +660,62 @@ com.sakib.blackbox.AppLockActivity$1 -> a.j:
     520:539:android.view.View com.sakib.blackbox.MainActivity$3.getView(int,android.view.View,android.view.ViewGroup):338 -> getView
     540:550:void com.sakib.blackbox.MainActivity$Row.bind(com.sakib.blackbox.MainActivity$Item,boolean,boolean):1133:1133 -> getView
     540:550:android.view.View com.sakib.blackbox.MainActivity$3.getView(int,android.view.View,android.view.ViewGroup):338 -> getView
-    551:560:android.view.View getView(int,android.view.View,android.view.ViewGroup):89:89 -> getView
-    561:567:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):206:206 -> getView
-    561:567:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    568:572:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):207:207 -> getView
-    568:572:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    573:598:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):208:208 -> getView
-    573:598:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    599:605:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):209:209 -> getView
-    599:605:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    606:612:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):210:210 -> getView
-    606:612:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    613:615:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):211:211 -> getView
-    613:615:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    616:620:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):212:212 -> getView
-    616:620:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    621:638:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):213:213 -> getView
-    621:638:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    639:643:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):214:214 -> getView
-    639:643:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    644:646:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):215:215 -> getView
-    644:646:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    647:654:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):216:216 -> getView
-    647:654:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    655:664:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):217:217 -> getView
-    655:664:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    665:672:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):218:218 -> getView
-    665:672:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    673:674:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):219:219 -> getView
-    673:674:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
+    551:560:android.view.View getView(int,android.view.View,android.view.ViewGroup):105:105 -> getView
+    561:567:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):260:260 -> getView
+    561:567:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    568:572:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):261:261 -> getView
+    568:572:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    573:598:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):262:262 -> getView
+    573:598:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    599:605:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):263:263 -> getView
+    599:605:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    606:612:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):264:264 -> getView
+    606:612:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    613:615:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):265:265 -> getView
+    613:615:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    616:620:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):266:266 -> getView
+    616:620:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    621:638:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):267:267 -> getView
+    621:638:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    639:643:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):268:268 -> getView
+    639:643:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    644:646:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):269:269 -> getView
+    644:646:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    647:654:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):270:270 -> getView
+    647:654:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    655:664:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):271:271 -> getView
+    655:664:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    665:672:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):272:272 -> getView
+    665:672:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    673:674:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):273:273 -> getView
+    673:674:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
     675:700:long com.sakib.blackbox.Prefs.appTimeout(android.content.Context,java.lang.String):64:64 -> getView
-    675:700:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):219 -> getView
-    675:700:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    701:718:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):220:220 -> getView
-    701:718:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
+    675:700:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):273 -> getView
+    675:700:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    701:718:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):274:274 -> getView
+    701:718:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
     719:731:long com.sakib.blackbox.Prefs.globalTimeout(android.content.Context):61:61 -> getView
-    719:731:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):220 -> getView
-    719:731:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    732:760:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):220:220 -> getView
-    732:760:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    761:772:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):221:221 -> getView
-    761:772:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    773:779:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):222:222 -> getView
-    773:779:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    780:796:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):223:223 -> getView
-    780:796:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    797:818:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):224:224 -> getView
-    797:818:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    819:823:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):225:225 -> getView
-    819:823:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    824:844:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):226:226 -> getView
-    824:844:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
-    845:849:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):227:227 -> getView
-    845:849:android.view.View getView(int,android.view.View,android.view.ViewGroup):89 -> getView
+    719:731:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):274 -> getView
+    719:731:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    732:760:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):274:274 -> getView
+    732:760:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    761:772:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):275:275 -> getView
+    761:772:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    773:779:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):276:276 -> getView
+    773:779:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    780:796:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):277:277 -> getView
+    780:796:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    797:818:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):278:278 -> getView
+    797:818:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    819:823:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):279:279 -> getView
+    819:823:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    824:844:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):280:280 -> getView
+    824:844:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
+    845:849:android.view.View com.sakib.blackbox.AppLockActivity.row(com.sakib.blackbox.AppLockActivity$App):281:281 -> getView
+    845:849:android.view.View getView(int,android.view.View,android.view.ViewGroup):105 -> getView
     0:11:int a.AppLockActivity$1.getViewTypeCount():0:0 -> getViewTypeCount
       # {"id":"com.android.tools.r8.synthesized"}
-com.sakib.blackbox.AppLockActivity$App -> a.k:
+com.sakib.blackbox.AppLockActivity$App -> a.l:
 # {"id":"sourceFile","fileName":"AppLockActivity.java"}
     java.lang.String pkg -> a
     java.lang.String label -> b
@@ -638,7 +726,7 @@ com.sakib.blackbox.AppLockService -> com.sakib.blackbox.AppLockService:
     java.lang.String last -> b
     long lastShow -> c
     android.content.BroadcastReceiver off -> d
-      # {"id":"com.android.tools.r8.residualsignature","signature":"La/l;"}
+      # {"id":"com.android.tools.r8.residualsignature","signature":"La/m;"}
     java.util.HashSet unlocked -> e
     java.util.HashMap left -> f
     0:6:void <clinit>():18:18 -> <clinit>
@@ -689,14 +777,14 @@ com.sakib.blackbox.AppLockService -> com.sakib.blackbox.AppLockService:
     18:25:void onServiceConnected():46:46 -> onServiceConnected
     26:53:void onServiceConnected():47:47 -> onServiceConnected
     54:66:void onServiceConnected():50:50 -> onServiceConnected
-com.sakib.blackbox.AppLockService$1 -> a.l:
+com.sakib.blackbox.AppLockService$1 -> a.m:
 # {"id":"sourceFile","fileName":"AppLockService.java"}
     com.sakib.blackbox.AppLockService this$0 -> a
     0:5:void <init>(com.sakib.blackbox.AppLockService):30:30 -> <init>
     0:4:void onReceive(android.content.Context,android.content.Intent):33:33 -> onReceive
     5:9:void onReceive(android.content.Context,android.content.Intent):34:34 -> onReceive
     10:16:void onReceive(android.content.Context,android.content.Intent):35:35 -> onReceive
-com.sakib.blackbox.Auth -> a.p:
+com.sakib.blackbox.Auth -> a.q:
 # {"id":"sourceFile","fileName":"Auth.java"}
     boolean pinOpen -> a
     android.content.SharedPreferences com.sakib.blackbox.Prefs.sp -> b
@@ -767,7 +855,7 @@ com.sakib.blackbox.Auth -> a.p:
     8:10:android.widget.TextView com.sakib.blackbox.U.tv(android.content.Context,java.lang.String,float,int):60:60 -> q
     11:14:android.widget.TextView com.sakib.blackbox.U.tv(android.content.Context,java.lang.String,float,int):61:61 -> q
     0:11:int com.sakib.blackbox.Prefs.view(android.content.Context):23:23 -> r
-com.sakib.blackbox.Auth$$ExternalSyntheticLambda0 -> a.m:
+com.sakib.blackbox.Auth$$ExternalSyntheticLambda0 -> a.n:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     android.app.Activity com.sakib.blackbox.Auth$$InternalSyntheticLambda$2$e580d481dbc9465317fc7f775bf459f917a34e5a8e32078d9d2f53d4c11e13f5$0.f$0 -> a
@@ -782,7 +870,7 @@ com.sakib.blackbox.Auth$$ExternalSyntheticLambda0 -> a.m:
       # {"id":"com.android.tools.r8.synthesized"}
     0:11:void com.sakib.blackbox.Auth.lambda$prompt$0(android.app.Activity,java.lang.String,java.lang.Runnable,java.lang.Runnable,android.content.DialogInterface,int):30:30 -> onClick
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/content/DialogInterface;I)V"}
-com.sakib.blackbox.Auth$$ExternalSyntheticLambda1 -> a.n:
+com.sakib.blackbox.Auth$$ExternalSyntheticLambda1 -> a.o:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.Auth$$ExternalSyntheticLambda1.$r8$classId -> a
@@ -794,7 +882,7 @@ com.sakib.blackbox.Auth$$ExternalSyntheticLambda1 -> a.n:
     6:14:void com.sakib.blackbox.Auth.lambda$pin$2(java.lang.Runnable):54:54 -> run
       # {"id":"com.android.tools.r8.residualsignature","signature":"()V"}
     15:23:void com.sakib.blackbox.Auth.lambda$pin$1(java.lang.Runnable):54:54 -> run
-com.sakib.blackbox.Auth$1 -> a.o:
+com.sakib.blackbox.Auth$1 -> a.p:
 # {"id":"sourceFile","fileName":"Auth.java"}
     java.lang.Runnable val$ok -> a
     android.app.Activity val$a -> b
@@ -870,7 +958,7 @@ com.sakib.blackbox.LockActivity -> com.sakib.blackbox.LockActivity:
     3:10:void onResume():77:77 -> onResume
     0:2:void onStop():92:92 -> onStop
     3:16:void onStop():93:93 -> onStop
-com.sakib.blackbox.LockActivity$$ExternalSyntheticLambda1 -> a.q:
+com.sakib.blackbox.LockActivity$$ExternalSyntheticLambda1 -> a.r:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.LockActivity$$ExternalSyntheticLambda1.$r8$classId -> a
@@ -927,7 +1015,7 @@ com.sakib.blackbox.MainActivity -> com.sakib.blackbox.MainActivity:
     java.util.concurrent.ExecutorService ex -> q
     android.os.Handler handler -> r
     java.lang.Runnable previewRun -> s
-      # {"id":"com.android.tools.r8.residualsignature","signature":"La/r;"}
+      # {"id":"com.android.tools.r8.residualsignature","signature":"La/s;"}
     android.util.LruCache cache -> t
       # {"id":"com.android.tools.r8.residualsignature","signature":"La/K;"}
     com.sakib.blackbox.MainActivity$Cell previewCell -> u
@@ -935,7 +1023,7 @@ com.sakib.blackbox.MainActivity -> com.sakib.blackbox.MainActivity:
     android.widget.FrameLayout root -> v
     android.widget.GridView grid -> w
     android.widget.BaseAdapter adapter -> x
-      # {"id":"com.android.tools.r8.residualsignature","signature":"La/j;"}
+      # {"id":"com.android.tools.r8.residualsignature","signature":"La/k;"}
     android.widget.TextView title -> y
     android.widget.TextView gateMsg -> z
     0:2:void <init>():56:56 -> <init>
@@ -1370,7 +1458,7 @@ com.sakib.blackbox.MainActivity -> com.sakib.blackbox.MainActivity:
     258:271:void updateSel():700:700 -> p
     272:274:void updateSel():701:701 -> p
     275:280:void updateSel():704:704 -> p
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda0 -> a.r:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda0 -> a.s:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.MainActivity$$ExternalSyntheticLambda0.$r8$classId -> a
@@ -1405,7 +1493,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda0 -> a.r:
     171:183:void com.sakib.blackbox.MainActivity.startPreview():867:867 -> run
     184:186:void com.sakib.blackbox.MainActivity.startPreview():868:868 -> run
     187:197:void com.sakib.blackbox.MainActivity.startPreview():870:870 -> run
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda1 -> a.A:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda1 -> a.B:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.MainActivity$$ExternalSyntheticLambda1.$r8$classId -> a
@@ -1637,7 +1725,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda1 -> a.A:
     726:739:void com.sakib.blackbox.MainActivity.act(java.lang.String):737:737 -> onClick
     726:739:void com.sakib.blackbox.MainActivity.lambda$addAct$22(java.lang.String,android.view.View):713 -> onClick
     726:739:void a.MainActivity$$ExternalSyntheticLambda1.onClick(android.view.View):0 -> onClick
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda10 -> a.s:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda10 -> a.t:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     com.sakib.blackbox.MainActivity com.sakib.blackbox.MainActivity$$InternalSyntheticLambda$1$fe761a4f4d5a868fee2a205766a05932998cee7cda6dff9b16180573746c2df4$5.f$0 -> a
@@ -1657,7 +1745,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda10 -> a.s:
     16:18:void com.sakib.blackbox.MainActivity.lambda$build$7(int,android.view.View):304 -> onClick
     19:22:void com.sakib.blackbox.MainActivity.setTab(int):470:470 -> onClick
     19:22:void com.sakib.blackbox.MainActivity.lambda$build$7(int,android.view.View):304 -> onClick
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda11 -> a.t:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda11 -> a.u:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     com.sakib.blackbox.MainActivity com.sakib.blackbox.MainActivity$$InternalSyntheticLambda$1$fe761a4f4d5a868fee2a205766a05932998cee7cda6dff9b16180573746c2df4$6.f$0 -> a
@@ -1712,7 +1800,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda11 -> a.t:
     163:166:void com.sakib.blackbox.MainActivity.lambda$build$8(android.widget.AdapterView,android.view.View,int,long):355 -> onItemClick
     167:172:void com.sakib.blackbox.MainActivity.open(com.sakib.blackbox.MainActivity$Item):853:853 -> onItemClick
     167:172:void com.sakib.blackbox.MainActivity.lambda$build$8(android.widget.AdapterView,android.view.View,int,long):355 -> onItemClick
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda12 -> a.u:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda12 -> a.v:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     com.sakib.blackbox.MainActivity com.sakib.blackbox.MainActivity$$InternalSyntheticLambda$1$fe761a4f4d5a868fee2a205766a05932998cee7cda6dff9b16180573746c2df4$7.f$0 -> a
@@ -1725,7 +1813,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda12 -> a.u:
     26:29:boolean com.sakib.blackbox.MainActivity.lambda$build$9(android.widget.AdapterView,android.view.View,int,long):361:361 -> onItemLongClick
     30:31:boolean com.sakib.blackbox.MainActivity.lambda$build$9(android.widget.AdapterView,android.view.View,int,long):362:362 -> onItemLongClick
     32:34:boolean com.sakib.blackbox.MainActivity.lambda$build$9(android.widget.AdapterView,android.view.View,int,long):363:363 -> onItemLongClick
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda13 -> a.v:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda13 -> a.w:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     com.sakib.blackbox.MainActivity com.sakib.blackbox.MainActivity$$InternalSyntheticLambda$1$fe761a4f4d5a868fee2a205766a05932998cee7cda6dff9b16180573746c2df4$8.f$0 -> a
@@ -1770,7 +1858,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda13 -> a.v:
     252:253:void com.sakib.blackbox.MainActivity.stopPreview():884:884 -> onTouch
     252:253:boolean com.sakib.blackbox.MainActivity.lambda$build$10(android.view.View,android.view.MotionEvent):405 -> onTouch
     254:256:boolean com.sakib.blackbox.MainActivity.lambda$build$10(android.view.View,android.view.MotionEvent):406:406 -> onTouch
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda14 -> a.w:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda14 -> a.x:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.MainActivity$$ExternalSyntheticLambda14.$r8$classId -> a
@@ -1883,7 +1971,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda14 -> a.w:
     396:399:void a.MainActivity$$ExternalSyntheticLambda14.onClick(android.view.View):0 -> onClick
     400:407:void com.sakib.blackbox.MainActivity.lambda$build$11(android.view.View):437:437 -> onClick
     400:407:void a.MainActivity$$ExternalSyntheticLambda14.onClick(android.view.View):0 -> onClick
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda15 -> a.x:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda15 -> a.y:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     com.sakib.blackbox.MainActivity com.sakib.blackbox.MainActivity$$InternalSyntheticLambda$2$11669eb43b98a232a94939cb38998260a2296b7a1871d479ca942292370dc75b$0.f$0 -> a
@@ -1904,7 +1992,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda15 -> a.x:
     67:93:void com.sakib.blackbox.MainActivity.lambda$act$23(java.io.File,java.lang.String):743 -> accept
     94:98:void com.sakib.blackbox.MainActivity.lambda$act$23(java.io.File,java.lang.String):744:744 -> accept
     99:102:void com.sakib.blackbox.MainActivity.lambda$act$23(java.io.File,java.lang.String):745:745 -> accept
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda16 -> a.y:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda16 -> a.z:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.MainActivity$$ExternalSyntheticLambda16.$r8$classId -> a
@@ -1922,7 +2010,7 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda16 -> a.y:
     33:34:void a.MainActivity$$ExternalSyntheticLambda16.onClick(android.content.DialogInterface,int):0:0 -> onClick
     35:41:void com.sakib.blackbox.MainActivity.lambda$act$24(android.content.DialogInterface,int):753:753 -> onClick
     35:41:void a.MainActivity$$ExternalSyntheticLambda16.onClick(android.content.DialogInterface,int):0 -> onClick
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda18 -> a.z:
+com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda18 -> a.A:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int a.MainActivity$$ExternalSyntheticLambda18.$r8$classId -> a
@@ -1992,27 +2080,6 @@ com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda18 -> a.z:
     216:219:void a.MainActivity$$ExternalSyntheticLambda18.run():0 -> run
     220:227:void com.sakib.blackbox.MainActivity.lambda$startPreview$27(int,com.sakib.blackbox.MainActivity$Item):876:876 -> run
     220:227:void a.MainActivity$$ExternalSyntheticLambda18.run():0 -> run
-com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda22 -> a.B:
-# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
-# {"id":"com.android.tools.r8.synthesized"}
-    com.sakib.blackbox.MainActivity com.sakib.blackbox.MainActivity$$InternalSyntheticLambda$2$a110caba8f98fb207e45560d65817c9610b4fd71790548360a05b2f21b7d5ce8$0.f$0 -> a
-      # {"id":"com.android.tools.r8.synthesized"}
-    0:5:void a.MainActivity$$ExternalSyntheticLambda22.<init>(com.sakib.blackbox.MainActivity):0:0 -> <init>
-      # {"id":"com.android.tools.r8.synthesized"}
-    8:18:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):525:525 -> onMenuItemClick
-    19:20:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):532:532 -> onMenuItemClick
-    21:23:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):533:533 -> onMenuItemClick
-    24:37:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):534:534 -> onMenuItemClick
-    38:48:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):530:530 -> onMenuItemClick
-    49:59:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):529:529 -> onMenuItemClick
-    60:71:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):528:528 -> onMenuItemClick
-    72:84:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):527:527 -> onMenuItemClick
-    85:96:void com.sakib.blackbox.MainActivity.sortDialog():543:543 -> onMenuItemClick
-    85:96:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):526 -> onMenuItemClick
-    97:116:void com.sakib.blackbox.MainActivity.sortDialog():544:544 -> onMenuItemClick
-    97:116:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):526 -> onMenuItemClick
-    117:121:void com.sakib.blackbox.MainActivity.sortDialog():547:547 -> onMenuItemClick
-    117:121:boolean com.sakib.blackbox.MainActivity.lambda$menu$15(android.view.MenuItem):526 -> onMenuItemClick
 com.sakib.blackbox.MainActivity$$ExternalSyntheticLambda23 -> a.C:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}

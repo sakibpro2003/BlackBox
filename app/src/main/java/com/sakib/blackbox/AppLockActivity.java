@@ -19,6 +19,7 @@ import android.widget.BaseAdapter;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ListView;
+import android.widget.PopupMenu;
 import android.widget.TextView;
 
 import java.util.ArrayList;
@@ -45,6 +46,7 @@ public class AppLockActivity extends Activity {
     private BaseAdapter adapter;
     private TextView svcRow, battRow, defRow;
     private Set<String> locked;
+    private View bMore;
 
     @Override
     protected void onCreate(Bundle b) {
@@ -52,18 +54,32 @@ public class AppLockActivity extends Activity {
         U.setup(this, true);
         locked = Prefs.locked(this);
 
+        LinearLayout root = new LinearLayout(this);
+        root.setOrientation(LinearLayout.VERTICAL);
+        root.setBackgroundColor(U.BG);
+        root.setFitsSystemWindows(true);
+
+        // header
+        LinearLayout h = new LinearLayout(this);
+        h.setGravity(Gravity.CENTER_VERTICAL);
+        h.setPadding(U.dp(this, 20), U.dp(this, 8), U.dp(this, 12), U.dp(this, 4));
+        TextView title = U.tv(this, "App lock", 28, U.FG);
+        title.setTypeface(Typeface.DEFAULT_BOLD);
+        title.setSingleLine();
+        title.setGravity(Gravity.CENTER_VERTICAL);
+        h.addView(title, new LinearLayout.LayoutParams(0, U.dp(this, 56), 1f));
+        bMore = U.iconBtn(this, R.drawable.ic_more);
+        bMore.setOnClickListener(this::menu);
+        h.addView(bMore, U.iconLp(this));
+        root.addView(h, new LinearLayout.LayoutParams(-1, -2));
+
         ListView lv = new ListView(this);
-        lv.setFitsSystemWindows(true);
         lv.setBackgroundColor(U.BG);
         lv.setDivider(null);
         lv.setCacheColorHint(0);
 
         LinearLayout head = new LinearLayout(this);
         head.setOrientation(LinearLayout.VERTICAL);
-        TextView t = U.tv(this, "App lock", 24, U.FG);
-        t.setTypeface(Typeface.DEFAULT_BOLD);
-        t.setPadding(U.dp(this, 20), U.dp(this, 24), U.dp(this, 20), U.dp(this, 8));
-        head.addView(t);
         svcRow = headRow(head, () -> startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)));
         battRow = headRow(head, this::askBattery);
         defRow = headRow(head, () -> new AlertDialog.Builder(this).setTitle("Default re-lock time")
@@ -109,14 +125,43 @@ public class AppLockActivity extends Activity {
                     }).show();
             return true;
         });
-        setContentView(lv);
+        root.addView(lv, new LinearLayout.LayoutParams(-1, 0, 1f));
+        setContentView(root);
         loadApps();
+    }
+
+    private void menu(View anchor) {
+        PopupMenu pm = new PopupMenu(this, anchor);
+        pm.getMenu().add(0, 1, 0, "Hidden files");
+        pm.getMenu().add(0, 2, 1, "Settings");
+        pm.getMenu().add(0, 3, 2, "Lock now");
+        pm.setOnMenuItemClickListener(m -> {
+            switch (m.getItemId()) {
+                case 1:
+                    startActivity(new Intent(this, MainActivity.class));
+                    finish();
+                    break;
+                case 2:
+                    startActivity(new Intent(this, SettingsActivity.class));
+                    break;
+                case 3:
+                    MainActivity.unlocked = false;
+                    prompt();
+                    break;
+            }
+            return true;
+        });
+        pm.show();
     }
 
     @Override
     protected void onResume() {
         super.onResume();
-        if (!MainActivity.fresh(this)) { finish(); return; }
+        if (!MainActivity.fresh(this)) {
+            prompt();
+            return;
+        }
+        MainActivity.leftAt = System.currentTimeMillis();
         refreshHead();
     }
 
@@ -124,6 +169,14 @@ public class AppLockActivity extends Activity {
     protected void onPause() {
         MainActivity.leftAt = System.currentTimeMillis();
         super.onPause();
+    }
+
+    private void prompt() {
+        Auth.prompt(this, "Unlock BlackBox", () -> {
+            MainActivity.unlocked = true;
+            MainActivity.leftAt = System.currentTimeMillis();
+            refreshHead();
+        }, this::finish);
     }
 
     private TextView headRow(LinearLayout parent, Runnable click) {
@@ -144,6 +197,7 @@ public class AppLockActivity extends Activity {
     }
 
     private void refreshHead() {
+        if (svcRow == null) return;
         svcRow.setText(serviceOn(this)
                 ? "Step 1: Accessibility service is ON"
                 : "Step 1: Turn ON the BlackBox accessibility service (tap here)");
@@ -189,7 +243,7 @@ public class AppLockActivity extends Activity {
                 apps.clear();
                 apps.addAll(l);
                 sortApps();
-                adapter.notifyDataSetChanged();
+                if (adapter != null) adapter.notifyDataSetChanged();
             });
         }).start();
     }

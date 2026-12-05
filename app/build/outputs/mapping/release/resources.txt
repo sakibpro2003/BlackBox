@@ -17,12 +17,12 @@ Marking drawable:ic_move:2130837522 reachable: referenced from C:\Users\sakib\Do
 Marking drawable:ic_trash:2130837531 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:ic_share:2130837528 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:ic_edit:2130837511 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_folder:2130837513 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:ic_file:2130837512 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:ic_key:2130837517 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:ic_shield:2130837529 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:ic_info:2130837516 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking drawable:ic_folder:2130837513 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:ic_mail:2130837520 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking drawable:ic_file:2130837512 reachable: referenced from C:\Users\sakib\Downloads\BlackBox\BlackBox\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 @color/calc_bg : reachable=false
 @drawable/dlg_bg : reachable=false
 @drawable/ic_backspace : reachable=true
