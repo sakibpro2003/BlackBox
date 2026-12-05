@@ -85,6 +85,9 @@ final class Prefs {
     static boolean autoPreview(Context c) { return p(c).getBoolean("autopreview", true); }
     static void autoPreview(Context c, boolean v) { p(c).edit().putBoolean("autopreview", v).apply(); }
 
+    static boolean lockInstaller(Context c) { return p(c).getBoolean("lock_installer", false); }
+    static void lockInstaller(Context c, boolean v) { p(c).edit().putBoolean("lock_installer", v).apply(); }
+
     static void forget(Context c, String name) {
         p(c).edit().remove("o_" + name).remove("d_" + name).apply();
     }

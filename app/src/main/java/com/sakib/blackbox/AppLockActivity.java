@@ -44,7 +44,7 @@ public class AppLockActivity extends Activity {
 
     private final ArrayList<App> apps = new ArrayList<>();
     private BaseAdapter adapter;
-    private TextView svcRow, battRow, defRow;
+    private TextView svcRow, battRow, defRow, ess;
     private Set<String> locked;
     private LinearLayout root, gate;
     private ListView lv;
@@ -77,11 +77,21 @@ public class AppLockActivity extends Activity {
         setContentView(root);
     }
 
+    private void updateInstallerLock() {
+        boolean on = Prefs.lockInstaller(this);
+        for (String p : ESSENTIAL) {
+            if (on) locked.add(p); else locked.remove(p);
+        }
+        Prefs.locked(this, locked);
+    }
+
     private void buildList() {
         if (lv != null) {
             lv.setVisibility(View.VISIBLE);
             return;
         }
+        updateInstallerLock();
+
         lv = new ListView(this);
         lv.setBackgroundColor(U.BG);
         lv.setDivider(null);
@@ -94,14 +104,17 @@ public class AppLockActivity extends Activity {
         defRow = headRow(head, () -> new AlertDialog.Builder(this).setTitle("Default re-lock time")
                 .setItems(G_L, (d, i) -> { Prefs.globalTimeout(this, G_V[i]); refreshHead(); adapter.notifyDataSetChanged(); })
                 .show());
-        TextView ess = headRow(head, () -> {
-            for (String p : ESSENTIAL) locked.add(p);
-            Prefs.locked(this, locked);
+        ess = headRow(head, () -> {
+            boolean current = Prefs.lockInstaller(this);
+            Prefs.lockInstaller(this, !current);
+            updateInstallerLock();
             sortApps();
+            refreshHead();
             adapter.notifyDataSetChanged();
-            U.toast(this, "Settings and app installer are now locked");
+            U.toast(this, !current ? "App uninstallation protection ON" : "App uninstallation protection OFF");
         });
-        ess.setText("Lock Settings & app installer\nStops anyone from uninstalling BlackBox or changing permissions");
+        refreshHead();
+
         TextView hint = U.tv(this, "Tap an app to lock or unlock it. Long-press to set its own re-lock time.", 12, U.DIM);
         hint.setPadding(U.dp(this, 20), U.dp(this, 14), U.dp(this, 20), U.dp(this, 8));
         head.addView(hint);
@@ -247,6 +260,11 @@ public class AppLockActivity extends Activity {
         battRow.setText(ok ? "Step 2: Battery is set to unrestricted"
                 : "Step 2: Allow unrestricted battery so Samsung doesn't stop it (tap here)");
         defRow.setText("Default re-lock time: " + fmt(Prefs.globalTimeout(this)));
+        if (ess != null) {
+            boolean on = Prefs.lockInstaller(this);
+            ess.setText(on ? "Lock Settings & app installer: ON\nStops anyone from uninstalling apps or changing permissions"
+                    : "Lock Settings & app installer: OFF\nTap here to turn on protection against app uninstallation");
+        }
     }
 
     private void askBattery() {
